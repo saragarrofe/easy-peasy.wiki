@@ -1,4 +1,4 @@
-🗓️​​ September 9, 2024
+🗓️​​ _September 9, 2024_
 
 ## Meet the Team
 Cristina and Sara here! We're the minds behind Easy-Peasy🫛​, uniting our tech skills and culinary passion to make cooking fun and easy for everyone.
